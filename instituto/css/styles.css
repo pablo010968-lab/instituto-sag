@@ -1,0 +1,389 @@
+
+/* ESTILOS GENERALES */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F8F2DC;
+    margin: 0;
+    padding: 0 40px;
+}
+/* ENCABEZADO */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 0;
+}
+
+header img {
+    width: 200px;
+    height: auto;
+}
+
+header h1 {
+    flex: 1;
+    margin: 0;
+    text-align: center;
+}
+/* MENÚ */
+
+.nav {
+    border: 4px solid rgb(4, 78, 20);
+    border-radius: 10px;
+    width: 230px;
+    max-width: 100%;
+    padding: 10px;
+    margin: 20px 10px;
+    background-color: rgb(201, 243, 203);
+    box-shadow: 4px 12px 15px rgba(1, 17, 5, 1.0);
+    display: inline-block;
+    text-align: center;
+}
+
+/* TÍTULOS */
+
+h1 {
+    color: #264B2A;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    font-size: 60px;
+}
+
+h2 {
+    color: #264B2A;
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+}
+
+/* ENLACES */
+
+a {
+    text-decoration: none;
+    color: rgb(1, 31, 19);
+}
+
+/* PÁRRAFOS */
+
+p {
+    text-align: justify;
+}
+
+/* IMÁGENES Y VIDEO */
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* TABLETS */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 0 25px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .nav {
+        width: 200px;
+        margin: 15px 5px;
+    }
+    header img {
+    width: 150px;
+}
+}
+
+/* CELULARES */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 0 22px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .nav {
+        width: 100%;
+        margin: 10px 0;
+    }
+    header {
+    flex-direction: column;
+    gap: 10px;
+}
+
+header img {
+    width: 120px;
+}
+
+header h1 {
+    font-size: 26px;
+}
+}
+
+/* SECCIÓN DE SEDES */
+
+.sedes {
+    margin: 40px 0;
+}
+
+.sedes h2 {
+    text-align: center;
+}
+
+.sedes-contenedor {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.sede-card {
+    background-color: white;
+    border: 2px solid #264B2A;
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.sede-card h3 {
+     {
+    margin-bottom: 10px;
+}
+    color: #264B2A;
+}
+
+.imagen-sede {
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.enlace-mapa {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: #C9F3CB;
+    color: #264B2A;
+    border: 2px solid #264B2A;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.enlace-mapa:hover {
+    background-color: #264B2A;
+    color: white;
+}
+
+.pin-mapa {
+    width: 25px;
+    height: auto;
+}
+
+/* TABLETS Y CELULARES */
+
+@media (max-width: 600px) {
+
+    .sedes-contenedor {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+/* FOOTER */
+#footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    margin-top: 30px;
+    background-color: #C9F3CB;
+}
+
+.redes {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.redes h3 {
+    color: #264B2A;
+    font-size: 16px;
+    margin: 0;
+}
+
+.redes-lista {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.redes-lista li {
+    margin: 0;
+}
+
+.redes-lista a {
+    color: #264B2A;
+    font-weight: bold;
+}
+
+.icono-red {
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+.icono-facebook {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: #1877F2;
+    color: white;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.credito {
+    font-size: 11px;
+    margin: 0;
+    text-align: right;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+    #footer {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .redes {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+#carouselExampleInterval {
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+#carouselExampleInterval img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* MENÚ LATERAL DESPLEGABLE */
+
+.menu-lateral {
+    position: fixed;
+    top: 180px;
+    left: 0;
+    width: 215px;
+    padding: 15px;
+    background-color: #C9F3CB;
+    border: 3px solid rgb(4, 78, 20);
+    border-radius: 0 10px 10px 0;
+    box-shadow: 4px 5px 10px rgba(0, 0, 0, 0.3);
+    transform: translateX(-195px);
+    transition: transform 0.4s ease;
+    z-index: 1000;
+}
+
+.menu-lateral:hover,
+.menu-lateral:focus-within {
+    transform: translateX(0);
+}
+
+.menu-lateral ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 170px;
+}
+
+.menu-lateral li {
+    margin: 10px 0;
+}
+
+.menu-lateral a {
+    display: block;
+    padding: 10px;
+    text-align: center;
+    background-color: white;
+    border: 2px solid #264B2A;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.menu-lateral a:hover {
+    background-color: #264B2A;
+    color: white;
+}
+
+.menu-etiqueta {
+    position: absolute;
+    right: 0;
+    top: 15px;
+    writing-mode: vertical-rl;
+    padding: 3px;
+    font-size: 11px;
+    font-weight: normal;
+    color: #264B2A;
+}
+/* BIBLIOTECA */
+.biblioteca {
+    margin: 40px;
+}
+
+.boton-biblioteca,
+.opciones-cartillas a {
+    display: block;
+    width: 210px;
+    padding: 10px;
+    margin-bottom: 8px;
+    background-color: #264B2A;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.boton-biblioteca:hover,
+.opciones-cartillas a:hover {
+    background-color: #3D7042;
+}
+
+.opciones-cartillas {
+    display: none;
+    margin-left: 20px;
+}
