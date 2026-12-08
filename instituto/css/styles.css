@@ -387,3 +387,8 @@ header h1 {
     display: none;
     margin-left: 20px;
 }
+/* LISTADO CARTILLAS PDF */
+.lista-cartillas {
+    display: none;
+    margin-left: 20px;
+}
