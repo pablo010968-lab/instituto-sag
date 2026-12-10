@@ -1,0 +1,1 @@
+Desarrollo de una página web paraun instituto de preparación dealumnosde 7 grado para el ingreso a los secundarios de la UNCuyo. Primer trabajo con html, css y JS. Todavíaen desarrollo y a modo de prueba.
