@@ -1,51 +1,216 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Instituto SAG</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
-    <header><img src="imagenes/logo.jpg" alt="Logo Instituto SAG"></image></header>
-   <nav class="menu-lateral">
-    <span class="menu-etiqueta">MENÚ</span>
+    <header>
+        <img src="imagenes/logo.jpg" alt="Logo Instituto SAG">
+        <h1>Formulario de Inscripción</h1>
+    </header>
+    <nav class="menu-lateral">
+        <span class="menu-etiqueta">MENÚ</span>
 
-    <ul>
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-        <li><a href="padres.html">Padres</a></li>
-        <li><a href="biblioteca.html">Biblioteca</a></li>
-    </ul>
-</nav>
-        <br> 
-        <form action="" method="post"></form> 
-        <fieldset>
-            <legend>"datos de contacto"</legend>
-        </fieldset>
-
-        <footer id="footer">
-    <section class="redes">
-        <h3>Seguinos en redes</h3>
-
-        <ul class="redes-lista">
-            <li>
-                <a href="https://instagram.com/ingresosecundariounc"
-                   target="_blank" rel="noopener">
-                    <span class="icono-red">📷</span> Instagram
-                </a>
-            </li>
-
-            <li>
-                <a href="https://facebook.com"
-                   target="_blank" rel="noopener">
-                    <span class="icono-facebook">f</span> Facebook
-                </a>
-            </li>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="padres.html">Padres</a></li>
+            <li><a href="biblioteca.html">Biblioteca</a></li>
+             <li><a href="formulario.html">Inscripción</a></li>
         </ul>
-    </section>
 
-    <p class="credito">Diseñado por Quino007</p>
-</footer>
+
+
+    </nav>
+
+    <main>
+        <section>
+            <p>En el presente formulario se deberán ingresar todos los datos solicitados a fin de proceder a la
+                inscripción del alumno en el curso.</p><br>
+        </section>
+        <br>
+        <form action="" method="post">
+
+            <fieldset>
+    <legend>Datos del alumno</legend>
+
+    <div class="campo-formulario">
+        <label for="apellido-alumno">Apellido: <span class="obligatorio">*</span></label>
+        <input type="text" id="apellido-alumno" name="apellido-alumno"
+            spellcheck="false" required>
+        <span id="mensaje-apellido"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="nombre-alumno">Nombre: <span class="obligatorio">*</span></label>
+        <input type="text" id="nombre-alumno" name="nombre-alumno"
+            spellcheck="false" required>
+        <span id="mensaje-nombre"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="dni-alumno">DNI: <span class="obligatorio">*</span></label>
+        <input type="text" id="dni-alumno" name="dni-alumno"
+            maxlength="8" inputmode="numeric" spellcheck="false" required>
+        <span id="mensaje-dni"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="domicilio-alumno">Domicilio: <span class="obligatorio">*</span></label>
+        <input type="text" id="domicilio-alumno" name="domicilio-alumno"
+            spellcheck="false" required>
+        <span id="mensaje-domicilio"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="telefono-alumno">Teléfono: <span class="obligatorio">*</span></label>
+        <input type="tel" id="telefono-alumno" name="telefono-alumno"
+            maxlength="20" required>
+        <span id="mensaje-telefono"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="email-alumno">Correo electrónico: <span class="obligatorio">*</span></label>
+        <input type="email" id="email-alumno" name="email-alumno"
+            spellcheck="false" required>
+        <span id="mensaje-email"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="dni-archivo">Adjuntar imagen del DNI: <span class="obligatorio">*</span></label>
+        <input type="file" id="dni-archivo" name="dni-archivo"
+            accept=".jpg,.jpeg,.png,.pdf" required>
+        <span id="mensaje-archivo"></span>
+    </div>
+
+</fieldset>
+
+<fieldset>
+    <legend>Datos del padre</legend>
+
+    <div class="campo-formulario">
+        <label for="apellido-padre">Apellido: <span class="obligatorio">*</span></label>
+        <input type="text" id="apellido-padre" name="apellido-padre"
+            spellcheck="false" required>
+        <span id="mensaje-apellido-padre"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="nombre-padre">Nombre: <span class="obligatorio">*</span></label>
+        <input type="text" id="nombre-padre" name="nombre-padre"
+            spellcheck="false" required>
+        <span id="mensaje-nombre-padre"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="dni-padre">DNI: <span class="obligatorio">*</span></label>
+        <input type="text" id="dni-padre" name="dni-padre"
+            maxlength="8" inputmode="numeric" spellcheck="false" required>
+        <span id="mensaje-dni-padre"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="domicilio-padre">Domicilio: <span class="obligatorio">*</span></label>
+        <input type="text" id="domicilio-padre" name="domicilio-padre"
+            spellcheck="false" required>
+        <span id="mensaje-domicilio-padre"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="telefono-padre">Teléfono: <span class="obligatorio">*</span></label>
+        <input type="tel" id="telefono-padre" name="telefono-padre"
+            maxlength="20" required>
+        <span id="mensaje-telefono-padre"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="email-padre">Correo electrónico: <span class="obligatorio">*</span></label>
+        <input type="email" id="email-padre" name="email-padre"
+            spellcheck="false" required>
+        <span id="mensaje-email-padre"></span>
+    </div>
+    </fieldset>
+
+
+<fieldset>
+    <legend>Datos de la madre</legend>
+
+    <div class="campo-formulario">
+        <label for="apellido-madre">Apellido: <span class="obligatorio">*</span></label>
+        <input type="text" id="apellido-madre" name="apellido-madre"
+            spellcheck="false" required>
+        <span id="mensaje-apellido-madre"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="nombre-madre">Nombre: <span class="obligatorio">*</span></label>
+        <input type="text" id="nombre-madre" name="nombre-madre"
+            spellcheck="false" required>
+        <span id="mensaje-nombre-madre"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="dni-madre">DNI: <span class="obligatorio">*</span></label>
+        <input type="text" id="dni-madre" name="dni-madre"
+            maxlength="8" inputmode="numeric" spellcheck="false" required>
+        <span id="mensaje-dni-madre"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="domicilio-madre">Domicilio: <span class="obligatorio">*</span></label>
+        <input type="text" id="domicilio-madre" name="domicilio-madre"
+            spellcheck="false" required>
+        <span id="mensaje-domicilio-madre"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="telefono-madre">Teléfono: <span class="obligatorio">*</span></label>
+        <input type="tel" id="telefono-madre" name="telefono-madre"
+            maxlength="20" required>
+        <span id="mensaje-telefono-madre"></span>
+    </div>
+
+    <div class="campo-formulario">
+        <label for="email-madre">Correo electrónico: <span class="obligatorio">*</span></label>
+        <input type="email" id="email-madre" name="email-madre"
+            spellcheck="false" required>
+        <span id="mensaje-email-madre"></span>
+    </div>
+
+</fieldset>
+
+ </form>
+    </main>
+
+   
+
+    <footer id="footer">
+        <section class="redes">
+            <h3>Seguinos en redes</h3>
+
+            <ul class="redes-lista">
+                <li>
+                    <a href="https://instagram.com/ingresosecuuncuyo" target="_blank" rel="noopener">
+                        <span class="icono-red">📷</span> Instagram
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://facebook.com" target="_blank" rel="noopener">
+                        <span class="icono-facebook">f</span> Facebook
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <p class="credito">Diseñado por Quino007</p>
+    </footer>
+    <script src="js/funciones.js"></script>
 </body>
+
 </html>
